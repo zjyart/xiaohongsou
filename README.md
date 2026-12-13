@@ -2,10 +2,10 @@
 <h1 align="center">小红搜。</h1>
 <p align="center"><strong>让搜索更专注。</strong></p>
 <p align="center">在小红书里找答案，把注意力留给眼前的问题。</p>
-<p align="center"><a href="https://github.com/zjyart/xiaohongsou/releases/tag/v0.15.0.261213"><strong>下载 Mac 公开版</strong></a> · <a href="docs/chrome.md">Chrome 扩展</a> · <a href="https://zhaojunyu.com/apps/xiaohongsou/">官网</a> · <a href="docs/getting-started.md">开始使用</a></p>
+<p align="center"><a href="https://github.com/zjyart/xiaohongsou/releases/tag/v0.15.1.261213"><strong>下载 Mac 公开版</strong></a> · <a href="docs/chrome.md">Chrome 扩展</a> · <a href="https://zhaojunyu.com/apps/xiaohongsou/">官网</a> · <a href="docs/getting-started.md">开始使用</a></p>
 <p align="center">Apple 芯片 Mac · macOS 13+</p>
 
-> **公开测试版 0.15.0。** 当前尚未取得 Developer ID 签名与 Apple 公证，可能受系统安全限制。遇到系统或浏览器安全警告，请停止安装并联系开发者。
+> **公开测试版 0.15.1。** 当前尚未取得 Developer ID 签名与 Apple 公证，可能受系统安全限制。遇到系统或浏览器安全警告，请停止安装并联系开发者。
 
 <p align="center"><a href="docs/product-gallery.md#release-01431-scenes"><img src="assets/product-scenes-0.14.31/01-ps-tutorial-and-color.jpg" width="455" alt="修图时，在旁边的小红搜小窗里查 PS 教程。"></a> <a href="docs/product-gallery.md#release-01431-scenes"><img src="assets/product-scenes-0.14.31/02-finish-search-on-mac.jpg" width="455" alt="小窗底部可以结束本次搜索，回到手头的事。"></a></p>
 
@@ -13,9 +13,9 @@
 
 你可以用一扇小窗查资料，也可以展开窗口认真阅读。找到需要的内容后，点击“结束本次搜索”，回到简洁首页，继续自己的工作。
 
-读笔记读到一半，去评论区看了看，回来还能接着刚才那一行读。 [查看 0.15.0 图文更新](CHANGELOG.md)
+在搜索结果里看完这一组，决定要不要继续。找到了，在专注小窗点一下「结束并收起」，就能回去做手边的事。 [查看 0.15.1 图文更新](CHANGELOG.md)
 
-<p align="center"><img src="assets/0.15.0.261213/comments.png" width="332" alt="从评论区回到正文"> <img src="assets/0.15.0.261213/reminder.png" width="332" alt="阅读提醒与结束搜索"></p>
+<p align="center"><img src="assets/0.15.1.261213/groups.png" width="332" alt="搜索结果分组浏览"> <img src="assets/0.15.1.261213/finish.png" width="332" alt="从笔记结束并收起专注小窗"></p>
 
 上图用一篇早餐笔记演示 Mac 版。想留在 Chrome 里查资料，也可以用[小红搜扩展](docs/chrome.md)。它只在你点工具栏图标时打开，原来的小红书页面保持原样。
 
@@ -99,7 +99,7 @@
 
 ## 开始使用
 
-1. 从 [GitHub Releases](https://github.com/zjyart/xiaohongsou/releases/tag/v0.15.0.261213) 下载 `xiaohongsou-0.15.0.261213-arm64-public.zip`。
+1. 从 [GitHub Releases](https://github.com/zjyart/xiaohongsou/releases/tag/v0.15.1.261213) 下载 `xiaohongsou-0.15.1.261213-arm64-public.zip`。
 2. 解压，在系统允许打开的情况下启动 App。遇到安全警告请停止，不要绕过系统保护。
 3. 如小红书要求登录，在 App 内按原站流程登录，然后输入想了解的问题。
 
