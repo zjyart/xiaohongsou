@@ -17,7 +17,7 @@
 
 <p align="center"><img src="assets/0.15.1.261213/groups.png" width="332" alt="搜索结果分组浏览"> <img src="assets/0.15.1.261213/finish.png" width="332" alt="从笔记结束并收起专注小窗"></p>
 
-上图用一篇早餐笔记演示 Mac 版。想留在 Chrome 里查资料，也可以用[小红搜扩展](docs/chrome.md)。它只在你点工具栏图标时打开，原来的小红书页面保持原样。
+上图用一篇早餐笔记演示 Mac 版。在 Chrome 里也可以用[小红搜扩展](docs/chrome.md)：选中文字后右键搜索，或在地址栏输入 `xhs`，按空格再搜。扩展不修改网页。
 
 <a id="产品图集"></a>
 

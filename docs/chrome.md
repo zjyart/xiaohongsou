@@ -1,14 +1,21 @@
 # 在 Chrome 里用小红搜
 
-如果你平时就用 Chrome 看小红书，点工具栏里的小红搜，输入关键词按回车，搜索结果会在新标签页打开。也可以粘贴朋友发来的整段分享文字，或者直接点「打开点点」。
+[下载 Chrome 扩展 0.17.0](https://github.com/zjyart/xiaohongsou/releases/download/chrome-v0.17.0/xiaohongsou-0.17.0-chrome.zip) · [校验值](https://github.com/zjyart/xiaohongsou/releases/download/chrome-v0.17.0/xiaohongsou-0.17.0-chrome.zip.sha256.txt) · [官网备用下载与历史版本](https://zhaojunyu.com/apps/xiaohongsou/get/#chrome)
 
-<img src="../assets/0.15.0.261213/chrome.png" width="372" alt="小红搜的 Chrome 工具栏弹窗">
+<img src="../assets/chrome-0.17.0/popup.png" width="410" alt="小红搜工具栏搜索框，已输入杭州人才补贴">
 
-## 安装或从旧版更新
+## 在哪里搜
 
-1. [下载 Chrome 扩展 0.15.0](https://github.com/zjyart/xiaohongsou/releases/download/v0.15.0.261213/xiaohongsou-0.15.0-chrome.zip)，解压到固定文件夹。
-2. 在 Chrome 打开 `chrome://extensions`。如果另装过旧版小红搜，先停用旧版。
-3. 开启开发者模式，选择「加载已解压的扩展程序」，选中包含 `manifest.json` 的文件夹。
-4. 刷新之前打开的小红书页面。可以把小红搜固定在工具栏，方便下次打开。
+- **工具栏**：点小红搜，输入关键词按回车，结果在新标签页打开。
+- **快捷键**：Mac 按 `⇧⌘Y`，Windows 和 Linux 按 `Ctrl + Shift + Y`。遇到冲突，可以在 `chrome://extensions/shortcuts` 修改。
+- **地址栏**：输入 `xhs`，按空格或 Tab，再输入关键词，回车在当前标签页搜索。
+- **网页右键**：选中文字，右键选择「用小红搜搜索」，保留原来的标签页。
+- **分享笔记**：粘贴朋友发来的分享文字，识别出一条笔记链接后，点「打开笔记」。
 
-这份 ZIP 需要手动加载。扩展没有网页注入脚本，也不要求读取网站的权限。它不会接管首页、改动推荐和评论，或给笔记加按钮。Mac 应用里的智能专注和阅读提醒仍由 Mac 版提供。
+## 安装或更新
+
+1. 解压到固定文件夹。在 Chrome 打开 `chrome://extensions`。如果另装过旧版小红搜，先停用旧版。
+2. 开启开发者模式，选择「加载已解压的扩展程序」，选中包含 `manifest.json` 的文件夹。
+3. 在扩展程序页确认版本为 0.17.0。把小红搜固定在工具栏，下次就能直接打开。
+
+扩展免费使用，只申请右键菜单权限，不向网页注入脚本，不读取剪贴板，也不保存搜索记录。主动搜索的内容会交给小红书，浏览器和网站仍可能保留访问记录。智能专注和阅读提醒仍在 Mac 版里。
